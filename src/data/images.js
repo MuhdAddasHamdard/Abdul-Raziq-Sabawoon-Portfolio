@@ -4,7 +4,7 @@ import ads_prak from '../assets/images/ads_prak.jpg';
 import ads_smart from '../assets/images/ads_smart.jpg';
 import ads_techza from '../assets/images/ads_techza.jpg';
 import ads_wadi from '../assets/images/ads_wadi.jpg';
-import me from '../assets/images/me.jpg';
+import me from '../assets/images/me.png';
 import seo0 from '../assets/images/seo0.jpg';
 import seo1 from '../assets/images/seo1.jpg';
 import seo2 from '../assets/images/seo2.jpg';
