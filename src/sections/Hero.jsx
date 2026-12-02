@@ -9,6 +9,13 @@ const skills = [
   {label:'Social Media',icon:'share',className:'right-[2%] top-[61%]'},
 ];
 
+const highlights = [
+  {value:'4+',label:'Years of Experience'},
+  {value:'11',label:'Featured Projects & Accounts'},
+  {value:'8',label:'Brands Featured'},
+  {value:'8',label:'Professional Roles'},
+];
+
 export function Hero(){
   return <section id="home" className="relative isolate overflow-hidden bg-[#fffdf9] pb-12 pt-28 text-[#171717] sm:pt-32 lg:pb-16 lg:pt-36">
     <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
@@ -64,5 +71,32 @@ export function Hero(){
         {skills.map(skill=><span key={skill.label} className="inline-flex items-center gap-1.5 rounded-full bg-[#171717] px-3 py-1.5 text-[11px] font-semibold text-white"><I n={skill.icon} c="h-3.5 w-3.5 text-[#f7ad64]"/>{skill.label}</span>)}
       </div>
     </div>
+
+    <div className="relative mt-10 overflow-hidden border-y border-[#e9e2d9] bg-white/70 py-5 sm:mt-12" aria-label="Professional highlights">
+      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-[#fffdf9] to-transparent sm:w-24"/>
+      <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-[#fffdf9] to-transparent sm:w-24"/>
+      <div className="hero-stats-track flex w-max items-center">
+        {[0,1].map(copy=><div key={copy} className="flex shrink-0 items-center" aria-hidden={copy===1}>
+          {highlights.map((item,index)=><div key={item.label} className="flex items-center">
+            <div className="flex min-w-[190px] items-center justify-center gap-3 px-6 sm:min-w-[245px] sm:px-10">
+              <span className="text-3xl font-extrabold tracking-tight text-[#f28b36] sm:text-4xl">{item.value}</span>
+              <span className="max-w-[125px] text-left text-[10px] font-bold uppercase leading-[1.5] tracking-[.13em] text-[#625b54] sm:max-w-[150px] sm:text-[11px]">{item.label}</span>
+            </div>
+            <span className="h-1.5 w-1.5 rounded-full bg-[#e9a365]" aria-hidden="true"/>
+          </div>)}
+        </div>)}
+      </div>
+    </div>
+    <style>{`
+      @keyframes hero-stat-marquee {
+        from { transform: translateX(0); }
+        to { transform: translateX(-50%); }
+      }
+      .hero-stats-track { animation: hero-stat-marquee 32s linear infinite; }
+      .hero-stats-track:hover { animation-play-state: paused; }
+      @media (prefers-reduced-motion: reduce) {
+        .hero-stats-track { animation: none; }
+      }
+    `}</style>
   </section>;
 }
