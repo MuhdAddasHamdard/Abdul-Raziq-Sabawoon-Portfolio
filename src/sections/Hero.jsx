@@ -3,10 +3,10 @@ import {I} from '../components/Icon';
 import {Btn} from '../components/ui';
 
 const skills = [
-  {label:'Marketing',icon:'mega',className:'left-[5%] top-[13%]'},
-  {label:'Ads',icon:'chart',className:'right-[7%] top-[24%]'},
-  {label:'Brand',icon:'target',className:'left-[17%] top-[68%]'},
-  {label:'Social Media',icon:'share',className:'right-[2%] top-[61%]'},
+  {label:'Marketing',icon:'mega',className:'left-[1%] top-[15%] -rotate-6 sm:left-[5%] sm:top-[13%]'},
+  {label:'Ads',icon:'chart',className:'right-[1%] top-[29%] rotate-6 sm:right-[7%] sm:top-[24%]'},
+  {label:'Brand',icon:'target',className:'left-[7%] top-[69%] rotate-3 sm:left-[17%] sm:top-[68%]'},
+  {label:'Social Media',icon:'share',className:'right-0 top-[76%] -rotate-3 sm:right-[2%] sm:top-[61%]'},
 ];
 
 const highlights = [
@@ -38,14 +38,14 @@ export function Hero(){
         </p>
       </div>
 
-      <div className="relative mx-auto mt-5 min-h-[390px] max-w-5xl sm:mt-2 sm:min-h-[470px]">
-        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[250px] w-[250px] -translate-x-1/2 rounded-t-full bg-[#f7b36f] sm:h-[330px] sm:w-[390px]"/>
-        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[190px] w-[190px] -translate-x-1/2 rounded-t-full border border-white/50 sm:h-[260px] sm:w-[310px]"/>
-        <div className="absolute bottom-0 left-1/2 z-10 h-[350px] w-[260px] -translate-x-1/2 overflow-hidden sm:h-[430px] sm:w-[330px]">
+      <div className="relative mx-auto mt-1 min-h-[340px] max-w-5xl sm:mt-2 sm:min-h-[470px]">
+        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[225px] w-[235px] -translate-x-1/2 rounded-t-full bg-[#f7b36f] sm:h-[330px] sm:w-[390px]"/>
+        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[175px] w-[180px] -translate-x-1/2 rounded-t-full border border-white/50 sm:h-[260px] sm:w-[310px]"/>
+        <div className="absolute bottom-0 left-1/2 z-10 h-[320px] w-[245px] -translate-x-1/2 overflow-hidden sm:h-[430px] sm:w-[330px]">
           <img src={IMG.me} alt="Abdul Raziq Sabawoon" className="h-full w-full object-cover object-top [mask-image:linear-gradient(to_bottom,black_83%,transparent_100%)]"/>
         </div>
 
-        {skills.map(skill=><div key={skill.label} className={'absolute z-20 hidden items-center gap-1.5 rounded-full bg-[#171717] px-3 py-1.5 text-[11px] font-semibold text-white shadow-lg sm:inline-flex '+skill.className}>
+        {skills.map(skill=><div key={skill.label} className={'absolute z-20 inline-flex items-center gap-1 rounded-full bg-[#171717] px-2.5 py-1.5 text-[9px] font-semibold text-white shadow-lg sm:gap-1.5 sm:px-3 sm:text-[11px] '+skill.className}>
           <I n={skill.icon} c="h-3.5 w-3.5 text-[#f7ad64]"/>{skill.label}
         </div>)}
 
@@ -61,16 +61,12 @@ export function Hero(){
           <p className="mx-auto mt-0.5 max-w-[125px] text-[10px] leading-tight text-[#68615b]">in Digital Marketing &amp; Brand Growth</p>
         </div>
 
-        <div className="absolute bottom-5 left-1/2 z-30 flex -translate-x-1/2 items-center rounded-full border border-white/50 bg-[#302b26]/90 p-1 shadow-xl backdrop-blur">
-          <Btn href="#portfolio" v="m" className="!min-h-8 !rounded-full !px-3 !py-1.5 !text-[11px]">Portfolio <I n="arrow" c="h-3 w-3"/></Btn>
-          <a href="#contact" className="rounded-full px-3 py-1.5 text-[11px] font-semibold text-white transition hover:text-[#ffc184]">Hire me</a>
+        <div className="absolute bottom-3 left-1/2 z-30 flex h-10 -translate-x-1/2 items-center whitespace-nowrap rounded-full border border-white/50 bg-[#302b26]/90 p-1 shadow-xl backdrop-blur sm:bottom-5">
+          <Btn href="#portfolio" v="m" className="!h-8 !min-h-0 !rounded-full !px-4 !py-0 !text-[11px]">Portfolio <I n="arrow" c="h-3 w-3"/></Btn>
+          <a href="#contact" className="inline-flex h-8 items-center rounded-full px-4 text-[11px] font-semibold text-white transition hover:bg-white/10 hover:text-[#ffc184]">Hire me</a>
         </div>
       </div>
-
-      <div className="mx-auto -mt-1 flex max-w-3xl flex-wrap justify-center gap-2 sm:hidden">
-        {skills.map(skill=><span key={skill.label} className="inline-flex items-center gap-1.5 rounded-full bg-[#171717] px-3 py-1.5 text-[11px] font-semibold text-white"><I n={skill.icon} c="h-3.5 w-3.5 text-[#f7ad64]"/>{skill.label}</span>)}
-      </div>
-    </div>
+\n    </div>
 
     <div className="relative mt-10 overflow-hidden border-y border-[#e9e2d9] bg-white/70 py-5 sm:mt-12" aria-label="Professional highlights">
       <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-[#fffdf9] to-transparent sm:w-24"/>
