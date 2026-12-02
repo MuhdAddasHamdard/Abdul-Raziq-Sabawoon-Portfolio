@@ -1,6 +1,5 @@
 import {IMG} from '../data/images';
 import {I} from '../components/Icon';
-import {Btn} from '../components/ui';
 
 const skills = [
   {label:'Marketing',icon:'mega',className:'left-[1%] top-[15%] -rotate-6 sm:left-[5%] sm:top-[13%]'},
@@ -17,7 +16,7 @@ const highlights = [
 ];
 
 export function Hero(){
-  return <section id="home" className="relative isolate overflow-hidden bg-[#fffdf9] pb-12 pt-28 text-[#171717] sm:pt-32 lg:pb-16 lg:pt-36">
+  return <section id="home" className="relative isolate overflow-hidden bg-[#fffdf9] pb-12 pt-20 text-[#171717] sm:pt-32 lg:pb-16 lg:pt-36">
     <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
       <div className="absolute inset-0 opacity-[.22]" style={{backgroundImage:'radial-gradient(#d6d0c7 .7px,transparent .7px)',backgroundSize:'7px 7px'}}/>
       <div className="absolute -right-28 -top-32 h-80 w-80 rounded-full bg-orange-100/70 blur-3xl"/>
@@ -38,10 +37,10 @@ export function Hero(){
         </p>
       </div>
 
-      <div className="relative mx-auto mt-1 min-h-[340px] max-w-5xl sm:mt-2 sm:min-h-[470px]">
-        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[225px] w-[235px] -translate-x-1/2 rounded-t-full bg-[#f7b36f] sm:h-[330px] sm:w-[390px]"/>
-        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[175px] w-[180px] -translate-x-1/2 rounded-t-full border border-white/50 sm:h-[260px] sm:w-[310px]"/>
-        <div className="absolute bottom-0 left-1/2 z-10 h-[320px] w-[245px] -translate-x-1/2 overflow-hidden sm:h-[430px] sm:w-[330px]">
+      <div className="relative mx-auto mt-0 min-h-[310px] max-w-5xl sm:mt-2 sm:min-h-[470px]">
+        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[210px] w-[225px] -translate-x-1/2 rounded-t-full bg-[#f7b36f] sm:h-[330px] sm:w-[390px]"/>
+        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[160px] w-[170px] -translate-x-1/2 rounded-t-full border border-white/50 sm:h-[260px] sm:w-[310px]"/>
+        <div className="absolute bottom-0 left-1/2 z-10 h-[300px] w-[235px] -translate-x-1/2 overflow-hidden sm:h-[430px] sm:w-[330px]">
           <img src={IMG.me} alt="Abdul Raziq Sabawoon" className="h-full w-full object-cover object-top [mask-image:linear-gradient(to_bottom,black_83%,transparent_100%)]"/>
         </div>
 
@@ -61,9 +60,9 @@ export function Hero(){
           <p className="mx-auto mt-0.5 max-w-[125px] text-[10px] leading-tight text-[#68615b]">in Digital Marketing &amp; Brand Growth</p>
         </div>
 
-        <div className="absolute bottom-3 left-1/2 z-30 flex h-10 -translate-x-1/2 items-center whitespace-nowrap rounded-full border border-white/50 bg-[#302b26]/90 p-1 shadow-xl backdrop-blur sm:bottom-5">
-          <Btn href="#portfolio" v="m" className="!h-8 !min-h-0 !rounded-full !px-4 !py-0 !text-[11px]">Portfolio <I n="arrow" c="h-3 w-3"/></Btn>
-          <a href="#contact" className="inline-flex h-8 items-center rounded-full px-4 text-[11px] font-semibold text-white transition hover:bg-white/10 hover:text-[#ffc184]">Hire me</a>
+        <div className="absolute bottom-3 left-1/2 z-30 flex h-9 -translate-x-1/2 items-center whitespace-nowrap rounded-full border border-white/50 bg-[#302b26]/90 p-1 shadow-xl backdrop-blur sm:bottom-5">
+          <a href="#portfolio" className="inline-flex h-7 min-h-0 items-center justify-center gap-1.5 rounded-full bg-[#a5f3e5] px-4 py-0 text-[11px] font-bold leading-none text-[#171717] transition hover:bg-[#7ff0dd]">Portfolio <I n="arrow" c="h-3 w-3"/></a>
+          <a href="#contact" className="inline-flex h-7 items-center rounded-full px-4 text-[11px] font-semibold text-white transition hover:bg-white/10 hover:text-[#ffc184]">Hire me</a>
         </div>
       </div>
 
