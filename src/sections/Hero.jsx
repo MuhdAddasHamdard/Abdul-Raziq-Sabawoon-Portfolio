@@ -5,7 +5,7 @@ import {Btn} from '../components/ui';
 const skills = [
   {label:'Marketing',icon:'mega',className:'left-[5%] top-[13%]'},
   {label:'Ads',icon:'chart',className:'right-[7%] top-[24%]'},
-  {label:'Brand',icon:'target',className:'left-[10%] top-[48%]'},
+  {label:'Brand',icon:'target',className:'left-[17%] top-[68%]'},
   {label:'Social Media',icon:'share',className:'right-[2%] top-[61%]'},
 ];
 
