@@ -37,10 +37,10 @@ export function Hero(){
         </p>
       </div>
 
-      <div className="relative mx-auto mt-0 min-h-[310px] max-w-5xl sm:mt-2 sm:min-h-[470px]">
-        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[210px] w-[225px] -translate-x-1/2 rounded-t-full bg-[#f7b36f] sm:h-[330px] sm:w-[390px]"/>
-        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[160px] w-[170px] -translate-x-1/2 rounded-t-full border border-white/50 sm:h-[260px] sm:w-[310px]"/>
-        <div className="absolute bottom-0 left-1/2 z-10 h-[300px] w-[235px] -translate-x-1/2 overflow-hidden sm:h-[430px] sm:w-[330px]">
+      <div className="relative mx-auto -mt-7 min-h-[285px] max-w-5xl sm:mt-2 sm:min-h-[470px]">
+        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[200px] w-[225px] -translate-x-1/2 rounded-t-full bg-[#f7b36f] shadow-[0_0_35px_10px_rgba(247,179,111,0.22)] sm:h-[330px] sm:w-[390px] lg:h-[390px] lg:w-[520px] lg:shadow-[0_0_65px_22px_rgba(247,179,111,0.30)]"/>
+        <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[150px] w-[170px] -translate-x-1/2 rounded-t-full border border-white/25 shadow-[0_0_24px_8px_rgba(255,255,255,0.18)] sm:h-[260px] sm:w-[310px] lg:h-[305px] lg:w-[420px] lg:border-white/20 lg:shadow-[0_0_42px_14px_rgba(255,255,255,0.20)]"/>
+        <div className="absolute bottom-0 left-1/2 z-10 h-[285px] w-[235px] -translate-x-1/2 overflow-hidden sm:h-[430px] sm:w-[330px]">
           <img src={IMG.me} alt="Abdul Raziq Sabawoon" className="h-full w-full object-cover object-top [mask-image:linear-gradient(to_bottom,black_83%,transparent_100%)]"/>
         </div>
 
