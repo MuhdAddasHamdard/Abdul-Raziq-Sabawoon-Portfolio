@@ -3,9 +3,6 @@ import {About} from '../sections/About';
 import {Services} from '../sections/Services';
 import {Experience} from '../sections/Experience';
 import {Portfolio} from '../sections/Portfolio';
-import {Skills} from '../sections/Skills';
-import {Training} from '../sections/Training';
-import {Contact} from '../sections/Contact';
 
 export default function Home(){
   return <>
@@ -14,8 +11,5 @@ export default function Home(){
     <Services/>
     <Experience/>
     <Portfolio/>
-    <Skills/>
-    <Training/>
-    <Contact/>
   </>;
 }
