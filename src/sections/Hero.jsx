@@ -30,7 +30,7 @@ export function Hero(){
 
         <div className="mt-8 flex flex-wrap gap-3">
           <Btn href="#portfolio" v="m">Explore selected work <I n="arrow" c="h-4 w-4"/></Btn>
-          <Btn href="#contact" v="g">Discuss a project <I n="arrow-up-right" c="h-4 w-4"/></Btn>
+          <Btn href="#contact" v="g">Discuss a project <I n="arrow" c="h-4 w-4"/></Btn>
         </div>
 
         <div className="mt-11 border-t border-white/10 pt-6">
