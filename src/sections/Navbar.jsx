@@ -18,7 +18,7 @@ export function Navbar(){
     return()=>window.removeEventListener('scroll',update);
   },[pathname]);
   useEffect(()=>{
-    if(!onHome){setActiveSection(pathname.replace(/^\\//,'')||'home');return;}
+    if(!onHome){setActiveSection(pathname.slice(1)||'home');return;}
     const sectionIds=['home','about','services','experience','portfolio','contact'];
     const sections=sectionIds.map(id=>document.getElementById(id)).filter(Boolean);
     if(!sections.length)return;
