@@ -3,7 +3,7 @@ export const PROFILE={name:'Abdul Raziq Sabawoon',phone:'+93 782 830 350',email:
 export const FORM_ENDPOINT=''; // Set to a Formspree/Web3Forms URL to send messages. Empty = opens the visitor's email app instead.
 export const TODO={objective:'Add campaign objective.',strategy:'Add campaign strategy.',execution:'Add campaign execution details.',results:'Add project results & performance metrics.'};
 export const NAV=['Home','About','Services','Experience','Portfolio'];
-export const FOOTER_NAV=['Skills','Training','Contact'];
+export const FOOTER_NAV=['Skills','Training'];
 export const SERVICES=[
 ['target','Digital Marketing Strategy','Marketing strategies aligned with business objectives, audience needs, brand positioning and growth opportunities.'],
 ['search','SEO & Website Optimization','Keyword research, competitor analysis, on-page and technical SEO, website performance and organic visibility.'],
@@ -24,7 +24,6 @@ export const JOBS=[
 ['Professional Trainer & Social Media Manager','Ulearna Educational Centre — One Ummah NGO-Supported Program','December 2024 – August 2025','Taimani Street 8, Kabul','Delivered professional training in digital marketing.|Conducted workshops on SEO, social media marketing and PPC.|Managed the educational centre’s social media platforms.|Created student engagement and enrolment campaigns.'],
 ['Social Media Specialist','Eagerr Media Marketing Agency','December 2023 – August 2024','Peshawar, Pakistan','Managed multiple client accounts.|Created content strategies for diverse industries.|Implemented CRM-based customer engagement strategies.|Executed email marketing automation campaigns.|Delivered detailed analytics and campaign performance reports.'],
 ['Digital Marketing Officer','Swift Grow IT Solution','September 2022 – November 2023','Peshawar, Pakistan','Led SEO and PPC campaigns.|Managed Google Ads and Facebook Ads budgets.|Conducted data analysis using Google Analytics.|Increased website traffic and improved conversion rates.|Developed e-commerce marketing strategies.']];
-// Case studies: replace TODO fields & add real details/images here. img keys come from IMG.
 export const PROJECTS=[
 {n:'Adoosh',ind:'Client of Rqeam Ads Agency',type:'SEO & PPC',svc:['SEO','Google Ads','Meta Ads'],img:'seo0',cap:'Search Console screenshot'},
 {n:'Lazurrd',ind:'Client of Rqeam Ads Agency',type:'SEO & PPC',svc:['SEO','Google Ads','Meta Ads'],img:'seo1',cap:'Search Console screenshot'},
