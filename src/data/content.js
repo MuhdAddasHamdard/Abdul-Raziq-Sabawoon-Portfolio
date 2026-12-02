@@ -2,7 +2,8 @@ export const PROFILE={name:'Abdul Raziq Sabawoon',phone:'+93 782 830 350',email:
  linkedin:'https://www.linkedin.com/in/abdul-raziq-sabawoon-9030382b8/'};
 export const FORM_ENDPOINT=''; // Set to a Formspree/Web3Forms URL to send messages. Empty = opens the visitor's email app instead.
 export const TODO={objective:'Add campaign objective.',strategy:'Add campaign strategy.',execution:'Add campaign execution details.',results:'Add project results & performance metrics.'};
-export const NAV=['Home','About','Services','Experience','Portfolio','Skills','Training','Contact'];
+export const NAV=['Home','About','Services','Experience','Portfolio'];
+export const FOOTER_NAV=['Skills','Training','Contact'];
 export const SERVICES=[
 ['target','Digital Marketing Strategy','Marketing strategies aligned with business objectives, audience needs, brand positioning and growth opportunities.'],
 ['search','SEO & Website Optimization','Keyword research, competitor analysis, on-page and technical SEO, website performance and organic visibility.'],
