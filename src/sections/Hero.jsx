@@ -66,7 +66,8 @@ export function Hero(){
           <a href="#contact" className="inline-flex h-8 items-center rounded-full px-4 text-[11px] font-semibold text-white transition hover:bg-white/10 hover:text-[#ffc184]">Hire me</a>
         </div>
       </div>
-\n    </div>
+
+    </div>
 
     <div className="relative mt-10 overflow-hidden border-y border-[#e9e2d9] bg-white/70 py-5 sm:mt-12" aria-label="Professional highlights">
       <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-[#fffdf9] to-transparent sm:w-24"/>
